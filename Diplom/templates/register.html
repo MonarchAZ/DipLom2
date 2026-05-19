@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация - LinguaGroup</title>
+</head>
+<body>
+    <h1>Регистрация</h1>
+
+    <form method="POST">
+        <div>
+            <label>Имя пользователя:</label>
+            <input type="text" name="username" required>
+        </div>
+        <br>
+        <div>
+            <label>Email:</label>
+            <input type="email" name="email" required>
+        </div>
+        <br>
+        <div>
+            <label>Пароль:</label>
+            <input type="password" name="password" required>
+        </div>
+        <br>
+        <div>
+            <label>Подтвердите пароль:</label>
+            <input type="password" name="confirm_password" required>
+        </div>
+        <br>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+
+    <p>Уже есть аккаунт? <a href="/login">Войти</a></p>
+    <p><a href="/">Вернуться на главную</a></p>
+</body>
+</html>
